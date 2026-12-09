@@ -226,12 +226,38 @@ We avoid the congestive area by doing $1^2$ or $2^2$ or $3^2$ Slightly better th
 		\\
 		\\
 		Mary
+	\\
 	\end{NiceTabular}
 \end{table}
 
 
 \section{Double-hashing}
 We jump at almost a random distance away, because consistency is what causes our clustering. 
+
+
+turn data into value that's reaonsably small integer to use it as the array index. this is the hash funtion, and the index value is the hash value. 
+
+Data passes through a mathematical function, and it will create an integer reasonable in size for the index. We then store the data at that index. To store anything in the hash table, we do this process. to place it in the bucket of that array. The index is the hash value, the function is the hash function.
+
+
+A second piece of data tunr runs through a second hash function to create another integer used as the step to jump (If theres a collision), making it no longer fixed, as it is now depending on the data, so it's different every time. Thats why its double hashing. 
+%note for linear i think we do rb trees instead
+HASH TABLE size should be at  least twice the  size of the problem to guarantee a time complexity  of $O(1)$. 
+
+\[\text{Load factor} = \frac{\text{Problem size}}{\text{HashTable size}} < 0.5\]
+when approaching 1, it will get a time complexity of $n$, which we want to avoid. The recommended load factor is 0.5 or smaller, at most it is very rarely 0.7.
+
+It is possible to run into an infinite loop if we never find an empty space, by probing the same spaces over and over even if the hash table is still largely empty. The has table size then has to be a prime number. If it is prime, the same bucket will never be probed more than once. %this can be shown but no time... still im curious
+
+There's one more requirement. The second hash function: the step size should never be zero (it'd be an infinite loop again). (note in the handout our step size function is step size $= 5-(key \% 5))$ 
+Note these rules will only have to apply to double hashing. %probably place this at the top. 
+for the test calculate hash table size, assume we given 5 values, we go to the next prime ewnumber, 11, guarantees every bucket gets probed to avoid inf loop, and second hash function !=  0.
+
+
+\section{Java Collections Framework}
+Hash table, api uses separate chaining, api trees use rb trees. 
+If you want a good algorithm, just use the api, dont create your own stack or queue or quick sort... 
+quiz on heaps, jcf, and hashtable. %maybe no code? just graphs maybe?????
 
 
 

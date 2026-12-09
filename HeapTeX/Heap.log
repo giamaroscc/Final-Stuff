@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  3 DEC 2026 12:59
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.3.22)  8 DEC 2026 13:25
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -769,27 +769,27 @@ Package nicematrix Warning: Columns not used.
 (nicematrix)                document.
 
 [3] [4]
-Overfull \hbox (59.8018pt too wide) in paragraph at lines 191--193
+Overfull \hbox (59.8018pt too wide) in paragraph at lines 192--194
  [][][][][][] 
  []
 
 [5]
-Overfull \hbox (292.73422pt too wide) in paragraph at lines 197--199
+Overfull \hbox (292.73422pt too wide) in paragraph at lines 198--200
  [][][][][][] 
  []
 
-[6] (./Heap.aux)
+[6] [7] [8] (./Heap.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 29072 strings out of 467525
- 706897 string characters out of 5418982
- 1089862 words of memory out of 5000000
- 57672 multiletter control sequences out of 15000+600000
- 634121 words of font info for 65 fonts, out of 8000000 for 9000
+ 29454 strings out of 467525
+ 714657 string characters out of 5418982
+ 1106785 words of memory out of 5000000
+ 58054 multiletter control sequences out of 15000+600000
+ 634428 words of font info for 66 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  128i,14n,121p,1597b,1566s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb
@@ -800,10 +800,10 @@ usr/local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr
 local/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt12.pfb></usr/l
 ocal/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></u
 sr/local/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb>
-Output written on Heap.pdf (6 pages, 96822 bytes).
+Output written on Heap.pdf (8 pages, 102932 bytes).
 PDF statistics:
- 67 PDF objects out of 1000 (max. 8388607)
- 42 compressed objects within 1 object stream
+ 75 PDF objects out of 1000 (max. 8388607)
+ 48 compressed objects within 1 object stream
  0 named destinations out of 1000 (max. 500000)
  13 words of extra memory for PDF output out of 10000 (max. 10000000)
 
